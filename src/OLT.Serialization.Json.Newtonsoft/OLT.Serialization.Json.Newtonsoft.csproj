@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net10.0;net9.0;net8.0;netstandard2.0</TargetFrameworks>
+		<TargetFrameworks>net11.0;net10.0;netstandard2.0</TargetFrameworks>
 		<Description>
 			Type Converts, Extensions, etc. utilizing Newtonsoft.Json
 		</Description>
@@ -14,11 +14,7 @@
 		<Nullable>annotations</Nullable>
 	</PropertyGroup>
 
-	<PropertyGroup Condition="$(TargetFramework) == 'net8.0'">
-		<Nullable>enable</Nullable>
-	</PropertyGroup>
-
-	<PropertyGroup Condition="$(TargetFramework) == 'net9.0'">
+	<PropertyGroup Condition="$(TargetFramework) == 'net11.0'">
 		<Nullable>enable</Nullable>
 	</PropertyGroup>
 
@@ -36,7 +32,6 @@
 
 	<ItemGroup>
 		<PackageReference Include="Newtonsoft.Json" Version="[13.0.1,)" />
-	  <PackageReference Update="Microsoft.SourceLink.GitHub" Version="10.0.203" />
 	</ItemGroup>
 
 
